@@ -77,14 +77,7 @@ _DIGITS = {
 
 
 def regular(text, notfound="_"):
-    try:
-        undefined = _DIGITS[notfound]
-        iterator = iter(text)
-        while True:
-            char = next(iterator)
-            yield _DIGITS.get(char, undefined)
-    except StopIteration:
-        pass
+    pass
 
 
 def dot_muncher(text, notfound="_"):
